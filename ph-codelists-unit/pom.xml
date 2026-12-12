@@ -68,4 +68,24 @@
       <artifactId>ph-text</artifactId>
     </dependency>
   </dependencies>
+  <build>
+    <resources>
+      <!-- Don't specify the targetPath because this leads to a broken JAR file 
+        in combination with the bundle plugin (absolute file paths in ZIP file) -->
+      <resource>
+        <directory>${basedir}/src/main/resources</directory>
+        <filtering>true</filtering>
+        <includes>
+          <include>**/ph-codelists-version.properties</include>
+        </includes>
+      </resource>
+      <resource>
+        <directory>${basedir}/src/main/resources</directory>
+        <filtering>false</filtering>
+        <excludes>
+          <exclude>**/ph-codelists-version.properties</exclude>
+        </excludes>
+      </resource>
+    </resources>
+  </build>
 </project>
