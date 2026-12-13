@@ -7,6 +7,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 Code lists that do not belong into a single project: they are too big for an enum, or several projects
 (en16931-basics, phlox, ...) need them. Multi module Maven project, parent `ph-codelists-parent-pom`.
 
+The library version is available at runtime via `com.helger.codelists.unit.CCodelistsVersion.BUILD_VERSION` (and `BUILD_TIMESTAMP`), read via `BuildVersionInfo` (ph-commons 12.9.2+) from `ph-codelists-unit/src/main/resources/ph-codelists-version.properties`, which Maven fills with `${project.version}` and `${maven.build.timestamp}`; `ph-codelists-unit/pom.xml` filters only that file.
+
 Rules of the house:
 * One module per code list family; the module has no dependency besides `ph-commons`.
 * English names are the data. Other languages are optional resource bundles

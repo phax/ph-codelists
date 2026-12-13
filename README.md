@@ -50,6 +50,8 @@ mvn clean install
 # News and noteworthy
 
 v1.0.1 - work in progress
+* Requires at least ph-commons 12.9.2
+* Added the new class `CCodelistsVersion` in `ph-codelists-unit` with the constants `BUILD_VERSION` and `BUILD_TIMESTAMP`, read from the build-time generated `ph-codelists-version.properties`
 
 v1.0.0 - 2026-10-18
 * Initial version with `ph-codelists-unit`, including machine translated German names
